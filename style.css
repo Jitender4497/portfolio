@@ -466,3 +466,18 @@ html {
   display: inline-block !important;
   cursor: pointer !important;
 }
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .about-content {
+    order: 2;
+  }
+}
